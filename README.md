@@ -282,7 +282,7 @@ Type `i` and paste the contents with `Ctrl+Shift+v` of the file [linux_ips.py](h
 
 ## License
 
-MIT
+MIT - See the [LICENSE](https://github.com/ncklinux/Checkmk/blob/main/LICENSE) file in this project for details.
 
 ## Disclaimer
 
